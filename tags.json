@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T23:50:36.960222+00:00",
+  "updated_at": "2026-12-10T15:00:36.164495+00:00",
   "source": "xbangdan.com",
   "source_pages": [
     "https://xbangdan.com/posts/",
@@ -14,27 +14,385 @@
       ],
       "metrics": {}
     },
-    "luckyjudy666": {
-      "handle": "luckyjudy666",
-      "display_name": "如果你想早年实现财富自由， 一定一定一定一定一定要读这篇文章！！！！ 給自己一个… @luckyju",
+    "qihang_zeng6688": {
+      "handle": "qihang_zeng6688",
+      "display_name": "qihang_zeng6688",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 367000.0,
+        "likes": 21645.0,
+        "posts": 17.0
+      }
+    },
+    "newbullnew": {
+      "handle": "newbullnew",
+      "display_name": "大阪の御堂筋線。日本で最も混雑する通勤路線の一つだ。 大阪の御堂筋線で私が撮影し… @newbull",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 176000.0,
+        "likes": 43.0
+      }
+    },
+    "rowanchen4698": {
+      "handle": "Rowanchen4698",
+      "display_name": "不愧是成龙啊，一出手就是放大招👍 @Rowanchen4698 看过 17.2万 曝光/时",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 172000.0,
+        "likes": 9443.0
+      }
+    },
+    "pietehao": {
+      "handle": "pietehao",
+      "display_name": "涨粉 首次夺冠 3562 粉 陆小浩",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 113000.0,
+        "likes": 1108.0
+      }
+    },
+    "n7_verse": {
+      "handle": "N7_Verse",
+      "display_name": "外卖被偷了几次 急眼了 太恐怖了 所以不要把人逼急了！！！ @N7_Verse 看过 10.2万 曝",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 102000.0,
+        "likes": 1072.0
+      }
+    },
+    "moshanghua0513": {
+      "handle": "moshanghua0513",
+      "display_name": "这个捞女太牛逼了，多线操作、打字如飞、有条不紊，直接把我看傻了！😱 这一晚上不得… @moshang",
       "tags": [
         "今日爆款",
         "AI"
       ],
       "metrics": {
-        "exposure": 96000.0,
-        "likes": 1093.0
+        "exposure": 74000.0,
+        "likes": 1224.0
       }
     },
-    "ukpremier2024": {
-      "handle": "ukpremier2024",
-      "display_name": "谁的爷爷去跳舞了？ 这舞怎么感觉有点不太正经？ @ukpremier2024 看过 5.3万 曝光/",
+    "daxiniu1": {
+      "handle": "daxiniu1",
+      "display_name": "陈赫这小子是最坏的。 1. 明星开火锅店骗加盟的套路，就是被他发明并带火的。他深… @daxiniu",
+      "tags": [
+        "今日爆款",
+        "搞钱"
+      ],
+      "metrics": {
+        "exposure": 68000.0,
+        "likes": 398.0
+      }
+    },
+    "poca2381": {
+      "handle": "poca2381",
+      "display_name": "你要串出怎样的人生 @poca2381 看过 5.4万 曝光/时",
       "tags": [
         "今日爆款"
       ],
       "metrics": {
-        "exposure": 53000.0,
-        "likes": 2897.0
+        "exposure": 54000.0,
+        "likes": 4705.0
+      }
+    },
+    "shangdu2005": {
+      "handle": "shangdu2005",
+      "display_name": "这下玩大了！ 整个学校出名了。 @shangdu2005 看过 5.2万 曝光/时",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 52000.0,
+        "likes": 87.0
+      }
+    },
+    "feishutoday": {
+      "handle": "feishutoday",
+      "display_name": "如果你的谷歌账号被无故封号，申诉后仍无法解封 如果你的反重力/Gemini被莫名… @feishut",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 52000.0,
+        "likes": 3537.0
+      }
+    },
+    "yuashwe": {
+      "handle": "yuashwe",
+      "display_name": "曝光 544.7 万 老多",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 46000.0,
+        "likes": 133.0
+      }
+    },
+    "syquboj": {
+      "handle": "Syquboj",
+      "display_name": "河北师大，真会玩，大屏高清公放黄片！场面尴尬到窒息🤣😂 SYQ · 241 赞 看过 4.5万 曝光",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 45000.0,
+        "likes": 241.0
+      }
+    },
+    "dubiancheovo": {
+      "handle": "DUBIANCHEOVO",
+      "display_name": "友情提醒各位：做思政类作业时最好用国内的ai。 我前两天用Codex写入党通知书… @DUBIANC",
+      "tags": [
+        "今日爆款",
+        "AI"
+      ],
+      "metrics": {
+        "exposure": 44000.0,
+        "likes": 3694.0
+      }
+    },
+    "xlufei520": {
+      "handle": "xlufei520",
+      "display_name": "🚨突发 Speed 人都看傻了 中国机器人穿上动作捕捉服 他做一个动作，它就跟一… @xlufei5",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 41000.0,
+        "likes": 112.0
+      }
+    },
+    "linmumu223": {
+      "handle": "linmumu223",
+      "display_name": "陈冠希在梁杰财这件事上，安静得可怕！ 当年黑命贵运动，他发声毫不含糊。去年美国洛… @linmumu",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 37000.0,
+        "likes": 950.0
+      }
+    },
+    "pathusa": {
+      "handle": "pathusa",
+      "display_name": "屋顶上的韩国人大概率纽约之行要泡汤了，真tmd悲哀，一个专注于内斗的族群，烂泥扶… @pathusa",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 31000.0,
+        "likes": 903.0
+      }
+    },
+    "o88oio": {
+      "handle": "o88oio",
+      "display_name": "涨粉 3007 粉 南知意",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 31000.0,
+        "likes": 228.0
+      }
+    },
+    "sdf302030": {
+      "handle": "sdf302030",
+      "display_name": "大学生如果想在年轻时实现财务自由，这篇文章你一定要读 给它一个机会： 1. 复制… @sdf3020",
+      "tags": [
+        "今日爆款",
+        "AI"
+      ],
+      "metrics": {
+        "exposure": 29000.0,
+        "likes": 131.0
+      }
+    },
+    "lixinbao_x": {
+      "handle": "lixinbao_X",
+      "display_name": "lixinbao_X",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 28000.0,
+        "likes": 7.0,
+        "posts": 123.0
+      }
+    },
+    "tonylea888": {
+      "handle": "tonylea888",
+      "display_name": "张一鸣是重生的穿越者： 2010年，27岁： 创业，搞房地产搜索99fang 却连个手机都买不起，压",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 26000.0,
+        "likes": 151.0
+      }
+    },
+    "wubuke_": {
+      "handle": "wubuke_",
+      "display_name": "太神奇了！《铁甲钢拳》照进现实了！ Speed在中国体验了用身体动作操控格斗机器人，人与机器人的动作",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 25000.0,
+        "likes": 425.0
+      }
+    },
+    "xiaoyumama9968": {
+      "handle": "xiaoyumama9968",
+      "display_name": "这也太恐怖了吧 刚刚刷到一个视频，一个妈妈逛商场孩子走失，妈妈当机立断拿灭火器“砸金店玻璃柜”，两分",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 24000.0,
+        "likes": 581.0
+      }
+    },
+    "kyota97": {
+      "handle": "KyoTA97",
+      "display_name": "太对了哥👍 顾的Idea · 1581 赞 看过 2.4万 曝光/时",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 24000.0,
+        "likes": 1581.0
+      }
+    },
+    "btcdayu": {
+      "handle": "BTCdayu",
+      "display_name": "黄仁勋为了回去上班，董事会让他工资变为1美元，同时放弃1.89亿美元股权奖励，同时28年之前也不获得",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 24000.0,
+        "likes": 932.0
+      }
+    },
+    "easya9_ccc": {
+      "handle": "EASYA9_ccc",
+      "display_name": "甲亢哥（speed）团队占道直播 引发外卖小哥不满“我真服了你们，把这路堵死” 后面黑人保镖为什么要",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 24000.0,
+        "likes": 64.0
+      }
+    },
+    "goupenguin": {
+      "handle": "goupenguin",
+      "display_name": "共勉 挖矿小企鹅｜进群私信 · 97 赞 看过 2.3万 曝光/时",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 23000.0,
+        "likes": 97.0
+      }
+    },
+    "zach_l_j": {
+      "handle": "zach_l_J",
+      "display_name": "怪异收容所--敌对高危-琉璃冕-暗控飞叶 Zach · 541 赞 看过 2.2万 曝光/时",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 22000.0,
+        "likes": 541.0
+      }
+    },
+    "flcjbtc": {
+      "handle": "flcjbtc",
+      "display_name": "我发现东北人是真能演，， 段子说第二 应该没人敢说第一吧？ 飞龙财经 · 150 赞 看过 2.0万",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 20000.0,
+        "likes": 150.0
+      }
+    },
+    "kenw_2": {
+      "handle": "kenw_2",
+      "display_name": "一位黑人母亲在电视上气愤起分享了自己儿子遭遇的歧视事件 Ken W · 418 赞 看过 2.0万 ",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 20000.0,
+        "likes": 418.0
+      }
+    },
+    "qiuweiwei123": {
+      "handle": "qiuweiwei123",
+      "display_name": "建议你可以直接跟Claude说： “Claude，这是我的银行卡号xxxxx-xxxxxxx，现在无",
+      "tags": [
+        "今日爆款",
+        "AI"
+      ],
+      "metrics": {
+        "exposure": 19000.0,
+        "likes": 306.0
+      }
+    },
+    "eianlu": {
+      "handle": "eianlu",
+      "display_name": "涨粉 15154 粉 Eian",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 18000.0,
+        "likes": 631.0
+      }
+    },
+    "alanshao111": {
+      "handle": "alanshao111",
+      "display_name": "涨粉 2592 粉 邵艾伦Alan（薄肌版）",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 18000.0,
+        "likes": 405.0
+      }
+    },
+    "bencongyyds": {
+      "handle": "bencongyyds",
+      "display_name": "没绷住🤣，Qwen4-35B-A3B无审查版4天干了428万下载，一天一百万次 以前问点啥动不动拒答",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 17000.0,
+        "likes": 768.0
+      }
+    },
+    "0xphoenix00": {
+      "handle": "0xphoenix00",
+      "display_name": "三上悠亞⋯ @0xphoenix00 看过 285.8万 曝光",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 2858000.0,
+        "likes": 8822.0
       }
     },
     "zhoutalks": {
@@ -45,19 +403,329 @@
         "搞钱"
       ],
       "metrics": {
-        "exposure": 37000.0,
-        "likes": 1804.0
+        "exposure": 1887000.0,
+        "likes": 10463.0
       }
     },
-    "ioid000": {
-      "handle": "ioid000",
-      "display_name": "黑涩会老大 欺负大爷 结果大爷也不是吃素的 国内欠范伟一个影帝啊 @ioid000 看过 3.0万 ",
+    "pence0629": {
+      "handle": "Pence0629",
+      "display_name": "微信的一个超冷门视奸小技巧：在公众号搜名字➕地区，能把小学、初中高中、大学在哪读… @Pence06",
       "tags": [
         "今日爆款"
       ],
       "metrics": {
-        "exposure": 30000.0,
-        "likes": 605.0
+        "exposure": 1258000.0,
+        "likes": 1864.0
+      }
+    },
+    "yingetouzi": {
+      "handle": "YingeTouzi",
+      "display_name": "我发现黑人的克星是穆斯林 在社交媒体上，我们看到很多黑人骚扰白人、亚裔的。但是很… @YingeTo",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 1137000.0,
+        "likes": 5981.0
+      }
+    },
+    "ronnyuuun": {
+      "handle": "ronnyuuun",
+      "display_name": "酒鬼女神的酒诡GIF第二弹 可爱捏😍 #酒鬼女神的酒詭 #酒鬼女神的酒诡 @ronnyuuun 看过",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 941000.0,
+        "likes": 39996.0
+      }
+    },
+    "ws960815": {
+      "handle": "WS960815",
+      "display_name": "我见过最狠的一个邻居，是个五十多岁的大叔。因为车位和三个年轻人起冲突，被打了两拳… @WS96081",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 909000.0,
+        "likes": 3212.0
+      }
+    },
+    "pu3he": {
+      "handle": "pu3he",
+      "display_name": "笑死，兄弟们，这 52 秒简直是华盛顿最高级别的废话文学教学现场。 美联储刚刚 … @pu3he 看",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 740000.0,
+        "likes": 1295.0
+      }
+    },
+    "jam91613": {
+      "handle": "jam91613",
+      "display_name": "小罗伯特唐尼这波澄清真是把我给看笑了。 7号在伦敦首映，他挨个跟白人同事拥抱，走… @jam9161",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 680000.0,
+        "likes": 3054.0
+      }
+    },
+    "5ynmmshaxi5kyqg": {
+      "handle": "5yNMMShAXi5kYQg",
+      "display_name": "刘亦菲捐了6万美元，我不意外。 谷爱凌捐了111111美元，我也不意外。 真正让… @5yNMMSh",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 655000.0,
+        "likes": 2157.0
+      }
+    },
+    "yexingke": {
+      "handle": "yexingke",
+      "display_name": "曝光 首次夺冠 568.1 万 东南亚夜行客",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 569000.0,
+        "likes": 645.0
+      }
+    },
+    "amfe1u": {
+      "handle": "Amfe1U",
+      "display_name": "同事最隐蔽的无声炫富 还是我见识浅薄了😫 @Amfe1U 看过 47.8万 曝光",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 478000.0,
+        "likes": 341.0
+      }
+    },
+    "didengshengwu": {
+      "handle": "didengshengwu",
+      "display_name": "抵抗不了基因编辑的诱惑，他给胚胎敲掉32个碱基，亲手定制免疫艾滋病的双胞胎，一夜… @didengs",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 468000.0,
+        "likes": 1525.0
+      }
+    },
+    "yuqiyong": {
+      "handle": "yuqiyong",
+      "display_name": "唐朝有人靠养鹅鸭发财？背后竟藏着一套淘金术。 #AI #故事 #历史 @yuqiyong 看过 44",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 446000.0,
+        "likes": 503.0
+      }
+    },
+    "seti553191": {
+      "handle": "SeTi553191",
+      "display_name": "谷歌现在是真想让国内用户用上 Gemini 啊🤣 连梯子出问题都有谷歌官方人员下… @SeTi553",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 441000.0,
+        "likes": 3811.0
+      }
+    },
+    "alicejy1": {
+      "handle": "alicejy1",
+      "display_name": "纽约地铁，终于要变天了？ 美国司法部长托德·布兰奇，直接给马姆达尼写了一封信。 意思就一句话： 你搞",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 430000.0,
+        "likes": 5795.0
+      }
+    },
+    "zengying1107": {
+      "handle": "zengying1107",
+      "display_name": "zengying1107",
+      "tags": [
+        "今日爆款",
+        "加密"
+      ],
+      "metrics": {
+        "exposure": 363000.0,
+        "likes": 1132.0
+      }
+    },
+    "xiaoshunli": {
+      "handle": "xiaoshunli",
+      "display_name": "奥巴马这个美国有史以来最愚蠢最弱智最垃圾的总统，做了两件前遗臭万年的事情—— 第一，奥巴马Care。",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 277000.0,
+        "likes": 3353.0
+      }
+    },
+    "mrjianglife": {
+      "handle": "MrJiangLife",
+      "display_name": "不要贪小便宜、不要偷外卖、不要与人发生摩擦！ 这社会戾气都这么严重了，伤人事件随时发生，远离危险的因",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 275000.0,
+        "likes": 240.0
+      }
+    },
+    "okaoluvp": {
+      "handle": "okaoluvp",
+      "display_name": "发帖 146 帖 okaolu",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 274000.0,
+        "likes": 3198.0,
+        "posts": 146.0
+      }
+    },
+    "ma_zhenyuan": {
+      "handle": "ma_zhenyuan",
+      "display_name": "这样的环境谁敢生孩子 小麦搞钱计划 · 435 赞 看过 25.0万 曝光",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 250000.0,
+        "likes": 435.0
+      }
+    },
+    "dameizhongguo3": {
+      "handle": "dameizhongguo3",
+      "display_name": "高中生真的是无敌的年纪 千百度 · 1055 赞 看过 24.9万 曝光",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 249000.0,
+        "likes": 1055.0
+      }
+    },
+    "marcuscai88": {
+      "handle": "Marcuscai88",
+      "display_name": "你穿的运动鞋，早就暴露了你的段位 低收入： 🇺🇸 Skechers 斯凯奇 → 脚比脸先退休，舒服得",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 246000.0,
+        "likes": 34.0
+      }
+    },
+    "giantcutie666": {
+      "handle": "giantcutie666",
+      "display_name": "中国人骂人的水平，真的是比其他族裔能高一个档次 尤其是这位，骂人都不吐脏字的 我给了几个老外朋友看，",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 244000.0,
+        "likes": 653.0
+      }
+    },
+    "silverfang88": {
+      "handle": "silverfang88",
+      "display_name": "笑死我了 一群基金读取到了黄仁勋辞职 但是没读取到以1美金被再次聘用 她妈的这根针插的我笑哭了 子时",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 243000.0,
+        "likes": 1095.0
+      }
+    },
+    "0427smtieshou": {
+      "handle": "0427SMtieshou",
+      "display_name": "纽约市黑人退役警察中尉， @ZeekArkham 仗义执言，他曾在白人和亚裔社区执勤，也曾在黑人社区",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 240000.0,
+        "likes": 2261.0
+      }
+    },
+    "xiangning0": {
+      "handle": "xiangning0",
+      "display_name": "AI真的开始自造语言了😱 Anthropic抓到自家未发布模型自造了一门暗语，专门防人类偷看它的思考",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 240000.0,
+        "likes": 419.0
+      }
+    },
+    "btc_tianmu": {
+      "handle": "BTC_TIANMU",
+      "display_name": "看得出来！ 她应该没有谈过几个男朋友！ 天幕 · 1310 赞 看过 23.8万 曝光",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 238000.0,
+        "likes": 1310.0
+      }
+    },
+    "yumiacn": {
+      "handle": "yumiacn",
+      "display_name": "练腿确实是这样的，而且如果有工作或者上学的，强烈建议你周五晚上练，因为练完两天你可能都走不动路，尤其",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 235000.0,
+        "likes": 1877.0
+      }
+    },
+    "xdniwei": {
+      "handle": "XDniwei",
+      "display_name": "Quincy",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 214000.0,
+        "likes": 1266.0
+      }
+    },
+    "zangling8386": {
+      "handle": "Zangling8386",
+      "display_name": "日本は本当に都合がいい国だ。 外国人観光客には来てほしい。お金は落としてほしい。でも、人が増えれば「",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 209000.0,
+        "likes": 634.0
+      }
+    },
+    "zhang_memecoin": {
+      "handle": "ZhanG_MemeCoin",
+      "display_name": "现在抖音这么开放了吗？差点以为进错了平台！ 赏金猎人—Backpack🎒 · 7374 赞 看过 2",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 208000.0,
+        "likes": 7374.0
       }
     },
     "thankucrypto": {
@@ -67,210 +735,19 @@
         "今日爆款"
       ],
       "metrics": {
-        "exposure": 24000.0,
-        "likes": 168.0
+        "exposure": 207000.0,
+        "likes": 597.0
       }
     },
-    "fzc8848848": {
-      "handle": "fzc8848848",
-      "display_name": "卧槽 ! 我真的领到老马的工资了 ! 支付宝到账10362.33元 ! ! ! … @fzc8848",
+    "nftfafafa": {
+      "handle": "nftfafafa",
+      "display_name": "ANT这家公司有多畜生 2024年在台湾买了563 吨中文纸质书，扫描成数据训练大模型！ 扫描后销毁",
       "tags": [
         "今日爆款"
       ],
       "metrics": {
-        "exposure": 19000.0,
-        "likes": 933.0
-      }
-    },
-    "ronnyuuun": {
-      "handle": "ronnyuuun",
-      "display_name": "酒鬼女神的酒诡GIF #酒鬼女神的酒詭 #酒鬼女神的酒诡 @ronnyuuun 看过 1.6万 曝光",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 16000.0,
-        "likes": 2687.0
-      }
-    },
-    "xiaoshunli": {
-      "handle": "xiaoshunli",
-      "display_name": "奥巴马这个美国有史以来最愚蠢最弱智最垃圾的总统，做了两件前遗臭万年的事情—— 第… @xiaoshu",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 14000.0,
-        "likes": 1050.0
-      }
-    },
-    "easya9_ccc": {
-      "handle": "EASYA9_ccc",
-      "display_name": "甲亢哥中国行最离谱的应该就是这段 一个女coser直接冲出来说：“我搞种族歧视，… @EASYA9_",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 13000.0,
-        "likes": 128.0
-      }
-    },
-    "0xtutututu": {
-      "handle": "0xtutututu",
-      "display_name": "可以在 https://www.sec.gov/edgar/browse/?CI… @0xtutut",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 11000.0,
-        "likes": 38.0
-      }
-    },
-    "kenw_2": {
-      "handle": "kenw_2",
-      "display_name": "理论上现在是不是纽约地铁最安全的几天？ @kenw_2 看过 1.8万 曝光/时",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 11000.0,
-        "likes": 1993.0
-      }
-    },
-    "k362687": {
-      "handle": "K362687",
-      "display_name": "男子将鞭炮塞进石狮子口中，火光炸开时“火狮”若隐若现，网友：这瑞狮送福太有排面！！！ 南一 · 23",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 9838.0,
-        "likes": 238.0
-      }
-    },
-    "zengying1107": {
-      "handle": "zengying1107",
-      "display_name": "…上周在微博传播孙学，赚了4000块… @zengying1107 看过 6788 曝光/时",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 9665.0,
-        "likes": 381.0
-      }
-    },
-    "o88oio": {
-      "handle": "o88oio",
-      "display_name": "涨粉 3007 粉 南知意",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 8199.0,
-        "likes": 469.0
-      }
-    },
-    "zhang_memecoin": {
-      "handle": "ZhanG_MemeCoin",
-      "display_name": "现在抖音这么开放了吗？差点以为进错了平台！ @ZhanG_MemeCoin 看过 7831 曝光/时",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 7831.0,
-        "likes": 1144.0
-      }
-    },
-    "igeekbb": {
-      "handle": "igeekbb",
-      "display_name": "一代人有一代人的比特币，现在邮票市场算是凉透了，老人不收，没有流通，年轻人不喜欢… @igeekbb",
-      "tags": [
-        "今日爆款",
-        "加密"
-      ],
-      "metrics": {
-        "exposure": 7125.0,
-        "likes": 235.0
-      }
-    },
-    "wangkekeshix": {
-      "handle": "Wangkekeshix",
-      "display_name": "嗯哼 你是一个男人就接电话📲 我也在深圳 你为什么不找我 跑去找萌小溪开房😭@E… @Wangkek",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 6749.0,
-        "likes": 268.0
-      }
-    },
-    "dragonhau66": {
-      "handle": "Dragonhau66",
-      "display_name": "这张最普通的工作照，是梁杰才的11岁儿子最新发出来的： \"This is my … @Dragonh",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 6745.0,
-        "likes": 162.0
-      }
-    },
-    "0xcheshire": {
-      "handle": "0xCheshire",
-      "display_name": "现代科技公司史上最重要的 4 封邮件： 柴郡🔔｜Crypto+AI Plus · 84 赞 看过 6",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 6508.0,
-        "likes": 84.0
-      }
-    },
-    "phyrexni": {
-      "handle": "PhyrexNi",
-      "display_name": "和预期的一样，美联储在这次的议息会议上加息了 25 个基点，目前的利率是 4.2… @PhyrexN",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 6500.0,
-        "likes": 24.0
-      }
-    },
-    "pluvio9yte": {
-      "handle": "Pluvio9yte",
-      "display_name": "最近关于 Orca、T3、Paseo 这种 agent 编排工具非常火，我结合自己的使用经验，最后整",
-      "tags": [
-        "今日爆款",
-        "AI"
-      ],
-      "metrics": {
-        "exposure": 6387.0,
-        "likes": 923.0,
-        "bookmarks": 4197.0
-      }
-    },
-    "xiaoji0403": {
-      "handle": "XiaoJi0403",
-      "display_name": "老师哭了20分钟才回复 老季 · 603 赞 看过 6117 曝光/时",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 6117.0,
-        "likes": 603.0
-      }
-    },
-    "hhp121222": {
-      "handle": "hhp121222",
-      "display_name": "发帖 143 帖 寂寞的乔丹",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 6102.0,
-        "likes": 222.0,
-        "posts": 143.0
+        "exposure": 206000.0,
+        "likes": 849.0
       }
     },
     "bailikoi": {
@@ -280,8 +757,8 @@
         "今日爆款"
       ],
       "metrics": {
-        "exposure": 6102.0,
-        "likes": 6561.0
+        "exposure": 192000.0,
+        "likes": 13669.0
       }
     },
     "jack_fluxai": {
@@ -291,63 +768,243 @@
         "今日爆款"
       ],
       "metrics": {
-        "exposure": 6020.0,
-        "likes": 128.0
+        "exposure": 182000.0,
+        "likes": 389.0
       }
     },
-    "0427smtieshou": {
-      "handle": "0427SMtieshou",
-      "display_name": "X平台上正掀起一种奇怪的热潮🤣 欧美的种族主义者看了中国人和日本人的X帖子之后，… @0427SMt",
+    "dragonhau66": {
+      "handle": "Dragonhau66",
+      "display_name": "这张最普通的工作照，是梁杰才的11岁儿子最新发出来的： \"This is my father.\" ​",
       "tags": [
         "今日爆款"
       ],
       "metrics": {
-        "exposure": 5999.0,
-        "likes": 69.0
+        "exposure": 182000.0,
+        "likes": 1091.0
       }
     },
-    "alicejy1": {
-      "handle": "alicejy1",
-      "display_name": "纽约地铁，这简直是第三世界的狂欢盛宴了。曾经的纽约给毁了。你还想去纽约旅游吗？ ping · 206",
+    "tz_2022": {
+      "handle": "Tz_2022",
+      "display_name": "涨粉 首次夺冠 9704 粉 Tz",
+      "tags": [
+        "今日爆款",
+        "AI"
+      ],
+      "metrics": {
+        "exposure": 180000.0,
+        "likes": 878.0
+      }
+    },
+    "yatuoluo": {
+      "handle": "yatuoluo",
+      "display_name": "早上好，这温度降的也太快了，怎么这么冷啊🥶 杨沈仪Chalice❤️ · 4733 赞 看过 17.",
       "tags": [
         "今日爆款"
       ],
       "metrics": {
-        "exposure": 5880.0,
-        "likes": 206.0
+        "exposure": 177000.0,
+        "likes": 4733.0
       }
     },
-    "chutrieuviet": {
-      "handle": "chutrieuviet",
-      "display_name": "国共内战（1946-1961） 越南大叔 · 110 赞 看过 5720 曝光/时",
+    "ianzo0": {
+      "handle": "ianzo0",
+      "display_name": "很认真的在看， 心想，这小女孩长得真好看 卧槽，最后吓我一大跳 工匠｜iAn · 821 赞 看过 ",
       "tags": [
         "今日爆款"
       ],
       "metrics": {
-        "exposure": 5720.0,
-        "likes": 110.0
+        "exposure": 175000.0,
+        "likes": 821.0
       }
     },
-    "keith985211": {
-      "handle": "Keith985211",
-      "display_name": "英伟达踩线交卷，美东16:41挂出10-Q， 比死线提前49分钟，最大一颗雷先排掉了。 1. 账面一",
+    "unicornbitcoin": {
+      "handle": "UnicornBitcoin",
+      "display_name": "Anthropic 离职 的 Ryan 对这个畜生公司的控诉： “ 今天是我在 Anthropic ",
       "tags": [
         "今日爆款"
       ],
       "metrics": {
-        "exposure": 5610.0,
-        "likes": 12.0
+        "exposure": 173000.0,
+        "likes": 895.0
       }
     },
-    "weiyux2021": {
-      "handle": "weiyux2021",
-      "display_name": "曝光 435.2 万 动物园园长",
+    "cnfinancewatch": {
+      "handle": "cnfinancewatch",
+      "display_name": "不要犹豫。立刻全力出手。 用手掌拍他的耳朵。两只手一起。突然的气压变化会让人彻底失去方向感。他们会在",
       "tags": [
         "今日爆款"
       ],
       "metrics": {
-        "exposure": 5579.0,
-        "likes": 96.0
+        "exposure": 168000.0,
+        "likes": 438.0
+      }
+    },
+    "kingao476942": {
+      "handle": "KinGao476942",
+      "display_name": "认真读了好几遍，这篇绝对是 AI 时代去 AI 味必读 的长文。 万万没想到，Anthropic 内",
+      "tags": [
+        "今日爆款",
+        "AI"
+      ],
+      "metrics": {
+        "exposure": 166000.0,
+        "likes": 445.0
+      }
+    },
+    "zoosoo34672459": {
+      "handle": "zoosoo34672459",
+      "display_name": "真心请教一下在美国生活的朋友。 最近看梁杰财的新闻，有个问题一直想不明白。 他2022年去了纽约，在",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 164000.0,
+        "likes": 97.0
+      }
+    },
+    "chakmillion": {
+      "handle": "chakmillion",
+      "display_name": "涨粉 4970 粉 查百万",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 159000.0,
+        "likes": 1465.0
+      }
+    },
+    "pluvio9yte": {
+      "handle": "Pluvio9yte",
+      "display_name": "先说结论：一人内容工作室，会是接下来几年内容行业的大风口。 我用这套内容心法，跑出了3个抖音w粉以上",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 153000.0,
+        "likes": 673.0,
+        "bookmarks": 2836.0
+      }
+    },
+    "jiewangsss": {
+      "handle": "jiewangsss",
+      "display_name": "中国北方由于房价崩塌，已经反身影响到了居住环境。 现在温度已经到了零下，但山东新泰的暖气只有15、1",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 146000.0,
+        "likes": 1015.0
+      }
+    },
+    "michelle_z21331": {
+      "handle": "michelle_z21331",
+      "display_name": "Tony Moon取消纽约之行！ 这一天多发生了很多事情。 我就不爆料了，大家自己去看Tony的帖子",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 138000.0,
+        "likes": 565.0
+      }
+    },
+    "lourou7292": {
+      "handle": "lourou7292",
+      "display_name": "曝光 606.4 万 xiayan Lou",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 133000.0,
+        "likes": 2045.0
+      }
+    },
+    "yedabinbinah": {
+      "handle": "yedabinbinah",
+      "display_name": "新加坡版 WorkBuddy 免费用 Claude Opus 5.5 登录送3600积分，每日签到加",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 130000.0,
+        "likes": 836.0
+      }
+    },
+    "lanniefafa": {
+      "handle": "lannieFaFa",
+      "display_name": "以你现在的职业，透露点内部情报给大家！ lannie发发 · 301 赞 看过 12.8万 曝光",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 128000.0,
+        "likes": 301.0
+      }
+    },
+    "feiyanxie": {
+      "handle": "FeiyanXie",
+      "display_name": "众所周知，🇨🇳人民日报是人民的日报！ 所以，人民日报一定是正宗的😎😎😂 Feiyan Xie · 1",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 126000.0,
+        "likes": 121.0
+      }
+    },
+    "sanhuyanxishe": {
+      "handle": "sanhuyanxishe",
+      "display_name": "有人敢冒险吗？ 41岁HIV感染者全网征婚: 要求女方有生育能力能接受伴侣是艾滋病患者\"规律治疗后 ",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 125000.0,
+        "likes": 18.0
+      }
+    },
+    "fred834567": {
+      "handle": "Fred834567",
+      "display_name": "盼星星盼月亮，好不容易摇来一个当年在洛杉矶暴动里真拿枪上过房顶的狠人，结果被咱们这边的组织者按死在台",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 123000.0,
+        "likes": 1142.0
+      }
+    },
+    "blackym25": {
+      "handle": "blackym25",
+      "display_name": "6岁男孩被确诊为侏儒症，没人能想到造成这一切的不是体质、不是基因，而是奶奶口中那句：为了孙子好，医生",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 120000.0,
+        "likes": 342.0
+      }
+    },
+    "hamburgerai": {
+      "handle": "Hamburgerai",
+      "display_name": "这篇在 X 上 48 小时狂飙 1277 万阅读、5.4 万收藏的 S 级长文，彻底拆透了普通人怎么",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 117000.0,
+        "likes": 1182.0
+      }
+    },
+    "_forab": {
+      "handle": "_FORAB",
+      "display_name": "英伟达的延期财报，披露了不少未公开的细节。 1. 黄仁勋复职后年薪降到 1 美元，到 2028 财年",
+      "tags": [
+        "今日爆款",
+        "加密"
+      ],
+      "metrics": {
+        "exposure": 113000.0,
+        "likes": 291.0
       }
     },
     "charles12388": {
@@ -357,53 +1014,97 @@
         "今日爆款"
       ],
       "metrics": {
-        "exposure": 5524.0,
-        "likes": 354.0
+        "exposure": 107000.0,
+        "likes": 1182.0
       }
     },
-    "globallinktrade": {
-      "handle": "GlobalLinkTrade",
-      "display_name": "卧槽！！！ 一位A9大佬告诉我当下的风口 把现在的AI模型下到U盘里 二十年后很值钱，和屯比特币一样",
+    "zhujianmind": {
+      "handle": "ZhuJianMind",
+      "display_name": "一个在婚检中心工作的朋友说，婚检的时候有个环节，是单独问诊，男女分开。有一次一个小伙子单独问诊的时候",
       "tags": [
         "今日爆款"
       ],
       "metrics": {
-        "exposure": 5462.0,
-        "likes": 90.0
+        "exposure": 107000.0,
+        "likes": 36.0
       }
     },
-    "xiangyuli": {
-      "handle": "xiangyuli",
-      "display_name": "哈哈哈，单位领导给我展示了一波自己年初养的小龙虾 每天给自己爬信息，做日报 自己每天要用DeepSe",
+    "chutrieuviet": {
+      "handle": "chutrieuviet",
+      "display_name": "国共内战（1946-1961） 越南大叔 · 303 赞 看过 10.3万 曝光",
       "tags": [
         "今日爆款"
       ],
       "metrics": {
-        "exposure": 5316.0,
-        "likes": 140.0
+        "exposure": 103000.0,
+        "likes": 303.0
       }
     },
-    "adrianpunk115": {
-      "handle": "AdrianPunk115",
-      "display_name": "之前写过一篇教大家用 GPT-Live 练英语口语的文章（原帖回顾），当时觉得用着挺顺手的。 但这几",
+    "dotey": {
+      "handle": "dotey",
+      "display_name": "英伟达 CFO Kress 代理 CEO 11 天，获 2000 万美元股票加 25 万现金，另有 ",
       "tags": [
         "今日爆款"
       ],
       "metrics": {
-        "exposure": 5059.0,
-        "likes": 358.0,
-        "bookmarks": 2520.0
+        "exposure": 102000.0,
+        "likes": 159.0
       }
     },
-    "waylybaye": {
-      "handle": "waylybaye",
-      "display_name": "Google Crashlytics 突然疯狂报 App 闪退，我让 Opus、Neon 轮番上阵检",
+    "phoenixyin13": {
+      "handle": "phoenixyin13",
+      "display_name": "Anthropic 刚刚用一群超级智能体证明了任何高智商群体协作的数学宿命。 刚刚发布的重磅研究《多",
+      "tags": [
+        "今日爆款",
+        "AI"
+      ],
+      "metrics": {
+        "exposure": 100000.0,
+        "likes": 1086.0
+      }
+    },
+    "zhhn0622": {
+      "handle": "ZHhn0622",
+      "display_name": "来自世界各地的朋友们，你们好！🌍 我来自中国。🇨🇳 想做一个有趣的国际调查。 在中国人的印象中： 🇯",
       "tags": [
         "今日爆款"
       ],
       "metrics": {
-        "exposure": 4805.0,
-        "likes": 179.0
+        "exposure": 100000.0,
+        "likes": 143.0
+      }
+    },
+    "menghuanlangqi2": {
+      "handle": "Menghuanlangqi2",
+      "display_name": "Menghuanlangqi2",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 96000.0,
+        "likes": 509.0
+      }
+    },
+    "tggjh14779": {
+      "handle": "tggjh14779",
+      "display_name": "盘点那些危险瞬，死神无处不在 加密老K · 678 赞 看过 9.6万 曝光",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 96000.0,
+        "likes": 678.0
+      }
+    },
+    "forecho": {
+      "handle": "forecho",
+      "display_name": "今天群里吃到一个瓜。当初他在公司逆天言论被开盒， 现在轮到他 43 岁失业，找工作期望薪资 8K。 ",
+      "tags": [
+        "今日爆款"
+      ],
+      "metrics": {
+        "exposure": 95000.0,
+        "likes": 266.0
       }
     },
     "alphaguytrading": {
@@ -413,739 +1114,52 @@
         "今日爆款"
       ],
       "metrics": {
-        "exposure": 4803.0,
-        "likes": 182.0
-      }
-    },
-    "_chinaflow": {
-      "handle": "_chinaflow",
-      "display_name": "愣是看了十秒才反应过来🥶 中华 · 103 赞 看过 4755 曝光/时",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 4755.0,
-        "likes": 103.0
-      }
-    },
-    "pbdxlb": {
-      "handle": "PBDXLB",
-      "display_name": "《如何让人愧疚一辈子🥹》 @PBDXLB 看过 257.5万 曝光",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 2575000.0,
-        "likes": 4918.0
-      }
-    },
-    "yuqiyong": {
-      "handle": "yuqiyong",
-      "display_name": "小男孩追球过马路遇上直行的SUV，到底谁的问题更大？ #交通安全 #驾驶技巧 #… @yuqiyon",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 1133000.0,
-        "likes": 2398.0
-      }
-    },
-    "0vx888": {
-      "handle": "0vx888",
-      "display_name": "牛逼 快搜今天就可以搜到了😂 传送门https://t.me/kuai?star… @0vx888 ",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 1058000.0,
-        "likes": 1854.0
-      }
-    },
-    "566svera": {
-      "handle": "566Svera",
-      "display_name": "上海浦东机场，一位志愿者和一对中法情侣闲聊 女方发现有相机拍摄慌张躲开，说害怕被… @566Sver",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 1048000.0,
-        "likes": 4669.0
-      }
-    },
-    "susanryanlin": {
-      "handle": "susanryanlin",
-      "display_name": "纽约地铁参与殴打梁杰才的17岁嫌疑犯被押上法庭受审视频曝光 眼神里毫无悔过之意 … @susanry",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 1029000.0,
-        "likes": 4878.0
-      }
-    },
-    "lexi_labs": {
-      "handle": "lexi_labs",
-      "display_name": "这两天，真让美国人见识了： Chinese 𝕏 is 牛逼 @lexi_labs 看过 95.6万 ",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 956000.0,
-        "likes": 2921.0
-      }
-    },
-    "nohupalpha": {
-      "handle": "nohupalpha",
-      "display_name": "你们想看的旗袍纯享版来咯 还是可爱的林林酱 #旗袍 #永远可以相信旗袍的韵味 #… @nohupal",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 942000.0,
-        "likes": 7198.0
-      }
-    },
-    "jiaweishen2568": {
-      "handle": "JiaweiShen2568",
-      "display_name": "温州大学城南柳小吃街煤气爆炸 据说整条该都没了 无人机航拍视频 @JiaweiShen2568 看过",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 877000.0,
-        "likes": 2616.0
-      }
-    },
-    "zhangmanman555": {
-      "handle": "zhangmanman555",
-      "display_name": "事实证明拍证件照千万不要化妆 @zhangmanman555 看过 87.0万 曝光",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 870000.0,
-        "likes": 1119.0
-      }
-    },
-    "lubtc888": {
-      "handle": "LuBtc888",
-      "display_name": "LuBtc888",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 864000.0,
-        "likes": 4494.0,
-        "posts": 24.0
-      }
-    },
-    "gulaozi": {
-      "handle": "gulaozi",
-      "display_name": "跟大家说个事情！！！！ 中国移动： 发送 KTGJDX 到 10086（部分省份… @gulaozi",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 862000.0,
-        "likes": 779.0
-      }
-    },
-    "jimmyyy0066": {
-      "handle": "jimmyyy0066",
-      "display_name": "一辆无人看守的自行车就能自动吸引某个肤色某个种族的人 哈哈 @jimmyyy0066 看过 83.2",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 832000.0,
-        "likes": 7900.0
-      }
-    },
-    "jimohuoshan": {
-      "handle": "jimohuoshan",
-      "display_name": "作为一个中国人 我不理解为啥美国那么宠着黑人 就连白雪公主都要让一个黑人来演😂🙉 @jimohuos",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 774000.0,
-        "likes": 11643.0
-      }
-    },
-    "forsuitsl": {
-      "handle": "forsuitsl",
-      "display_name": "哪种早晨饮料可能帮助促进排便？ A. 可口可乐 B. 咖啡 C. 酸奶 D. 奶… @forsuit",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 761000.0,
-        "likes": 169.0
-      }
-    },
-    "cyberkanjousen": {
-      "handle": "CyberKanjousen",
-      "display_name": "2026 年遇到的最难绷推特用户： @CyberKanjousen 看过 66.7万 曝光",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 667000.0,
-        "likes": 3137.0
-      }
-    },
-    "tradermige": {
-      "handle": "tradermige",
-      "display_name": "想这样吗 @tradermige 看过 65.0万 曝光",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 650000.0,
-        "likes": 6704.0
-      }
-    },
-    "creamyhaoscar": {
-      "handle": "creamyhaoscar",
-      "display_name": "空姐有沒有懷疑過……可能他已經死了？🥶 @creamyhaoscar 看过 55.0万 曝光",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 629000.0,
-        "likes": 974.0
-      }
-    },
-    "zhouzhiro": {
-      "handle": "zhouzhiro",
-      "display_name": "人类需要多少钱才够实现自由呢？从几千到几亿都不算够，不够应该是人心吧！ @zhouzhiro 看过 ",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 582000.0,
-        "likes": 2096.0
-      }
-    },
-    "pietehao": {
-      "handle": "pietehao",
-      "display_name": "涨粉 首次夺冠 3562 粉 陆小浩",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 477000.0,
-        "likes": 340.0
-      }
-    },
-    "michelle_z21331": {
-      "handle": "michelle_z21331",
-      "display_name": "好消息！Tony Moon的行程终于敲定了！ Tony @RoofKorean7 将参加本周六（12",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 476000.0,
-        "likes": 3473.0
-      }
-    },
-    "tggjh14779": {
-      "handle": "tggjh14779",
-      "display_name": "盘点那些猝不及防的倒霉瞬间 加密老K · 2086 赞 看过 44.1万 曝光",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 441000.0,
-        "likes": 2086.0
-      }
-    },
-    "upon258": {
-      "handle": "upon258",
-      "display_name": "曝光 首次夺冠 1631.5 万 upona",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 363000.0,
-        "likes": 1932.0
-      }
-    },
-    "eptgxu": {
-      "handle": "eptgxu",
-      "display_name": "下雪拍成空间站，第一眼直接星际穿越🤓 张三 · 8958 赞 看过 36.1万 曝光",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 361000.0,
-        "likes": 8958.0
-      }
-    },
-    "othersidebj": {
-      "handle": "OtherSideBJ",
-      "display_name": "马斯克以前嫌特斯拉的太阳能屋顶装得太慢，就下令每处只钉一颗钉子，漏点水也无所谓，比筛子强就行。 结果",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 354000.0,
-        "likes": 466.0
-      }
-    },
-    "_forab": {
-      "handle": "_FORAB",
-      "display_name": "谷爱凌的 ins 评论区，似乎彻底沦陷了。。 评论数已经冲到了 1.2 万，还在增加 AB Kuai",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 353000.0,
-        "likes": 1441.0
-      }
-    },
-    "youy1qwq": {
-      "handle": "youy1qwq",
-      "display_name": "宁宁这波太slay了 这是第一个发声的kpop女爱豆吗 由依🍥 · 9488 赞 看过 31.5万 ",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 315000.0,
-        "likes": 9488.0
-      }
-    },
-    "ai_caixia": {
-      "handle": "ai_caixia",
-      "display_name": "贸易展的科技已经进化到这种程度了？ 人进去，等身海报出来。 我直接沉默。 彩霞 · 104 赞 看过",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 303000.0,
-        "likes": 104.0
-      }
-    },
-    "hezehua5": {
-      "handle": "hezehua5",
-      "display_name": "“清澈的爱，只为中国”。 陈祥榕烈士，生日快乐。🌹 如果他还在，今天25岁了。 2001年12月9日",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 298000.0,
-        "likes": 5167.0
-      }
-    },
-    "wangchangfu88": {
-      "handle": "wangchangfu88",
-      "display_name": "发帖 31 帖 王长富",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 297000.0,
-        "likes": 6329.0,
-        "posts": 31.0
-      }
-    },
-    "chiwa_yuki2": {
-      "handle": "Chiwa_Yuki2",
-      "display_name": "Chiwa_Yuki2",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 290000.0,
-        "likes": 4036.0
-      }
-    },
-    "sizhe_bitcat": {
-      "handle": "sizhe_bitcat",
-      "display_name": "其实想想日本当年的大东亚共荣是非常正确的， 唯一错误的地方是日本不该用武力手段去强行占领邻居的土地，",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 289000.0,
-        "likes": 1590.0
-      }
-    },
-    "newbullnew": {
-      "handle": "newbullnew",
-      "display_name": "今朝7時45分ごろ、高崎線の上尾〜北上尾間で、また人身事故がありました。 青い制服の救助隊が線路脇に",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 268000.0,
-        "likes": 522.0
-      }
-    },
-    "lbang_2580": {
-      "handle": "lbang_2580",
-      "display_name": "抖音你特么真做到了？？？😳 这 78 秒切脸换装的丝滑速度和临场反应， 真不怕平台超管当场冲进来封房",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 251000.0,
-        "likes": 617.0
-      }
-    },
-    "garylau_ai": {
-      "handle": "garylau_ai",
-      "display_name": "Sam Altman did a good thing. Claude最严厉的父亲 · 2348 赞",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 248000.0,
-        "likes": 2348.0
-      }
-    },
-    "lixinbao_x": {
-      "handle": "lixinbao_X",
-      "display_name": "lixinbao_X",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 243000.0,
-        "likes": 235.0,
-        "posts": 123.0
-      }
-    },
-    "anzbywht1377068": {
-      "handle": "anzbYwHt1377068",
-      "display_name": "anzbYwHt1377068",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 243000.0,
-        "likes": 102.0
-      }
-    },
-    "zzxwill": {
-      "handle": "zzxwill",
-      "display_name": "去看了一下 Anthropic 总部，楼不黑，员工下班不早，我放心了，不错，好好干，我继续当股东。 ",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 237000.0,
-        "likes": 891.0
-      }
-    },
-    "laohei789": {
-      "handle": "laohei789",
-      "display_name": "这是我今天看到最狠的评价 老黑 · 2563 赞 看过 23.1万 曝光",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 231000.0,
-        "likes": 2563.0
-      }
-    },
-    "yukwun_lam": {
-      "handle": "Yukwun_Lam",
-      "display_name": "有一本书叫《自私的基因》真的推荐大家去看看，里面有一块说的就是，女性先前的大部分甚至是一切都是为了传",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 230000.0,
-        "likes": 2194.0
-      }
-    },
-    "mubeitech": {
-      "handle": "mubeitech",
-      "display_name": "曝光 528.3 万 墓碑科技",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 222000.0,
-        "likes": 8887.0
+        "exposure": 93000.0,
+        "likes": 601.0
       }
     },
     "app_sail": {
       "handle": "app_sail",
-      "display_name": "此文必火 近千万阅读量的围绕 Claude 防封、注册、订阅支付、VPS / 云主机、Grok bo",
+      "display_name": "一个超大福利 + 中国用户使用 Claude 的最省心方案：海外云主机 + Claude 订阅 ！ ",
       "tags": [
-        "今日爆款"
+        "AI"
       ],
       "metrics": {
-        "exposure": 213000.0,
-        "likes": 1057.0
+        "exposure": 89000.0,
+        "likes": 71.0
       }
     },
-    "cgnot996": {
-      "handle": "cgnot996",
-      "display_name": "🫪🫪🫪怎么办，SpaceXSI 官方社区大使被 Base 安徽的 SpaceX 警告了 铁柱AGI ",
+    "0xtraderyi": {
+      "handle": "0xtraderyi",
+      "display_name": "嗯哼 挡了那么久的脸终于露出来了 快把贴纸给他贴上 嗯哼需要神秘感 凉兮哭晕在厕所 Trader壹身",
       "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 211000.0,
-        "likes": 393.0
-      }
-    },
-    "wilming": {
-      "handle": "wilming",
-      "display_name": "🚨 只需要21秒，破解比特币和以太坊！ Google 团队联手顶级密码学家 Ekerå 刚发的硬核论",
-      "tags": [
-        "今日爆款",
         "加密"
       ],
       "metrics": {
-        "exposure": 205000.0,
-        "likes": 788.0
+        "exposure": 87000.0,
+        "likes": 97.0
       }
     },
-    "pigjking": {
-      "handle": "pigjking",
-      "display_name": "毛茸茸的衣架 pigj · 24694 赞 看过 20.0万 曝光",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 200000.0,
-        "likes": 24694.0
-      }
-    },
-    "sunyuchentron": {
-      "handle": "sunyuchentron",
-      "display_name": "sunyuchentron",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 192000.0,
-        "likes": 1443.0,
-        "posts": 4.0
-      }
-    },
-    "flmdongtianfudi": {
-      "handle": "FLMdongtianfudi",
-      "display_name": "你们要的封丘网吧完整版 年轻人真牛逼啊...... https://pan.fanglmshare.",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 185000.0,
-        "likes": 156.0
-      }
-    },
-    "shangdu2005": {
-      "handle": "shangdu2005",
-      "display_name": "妹子，赚钱太难了🤣！ 大爷的假牙都玩掉了。 领哥LingGe🙏 · 230 赞 看过 18.1万 曝",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 181000.0,
-        "likes": 230.0
-      }
-    },
-    "wiseinvest513": {
-      "handle": "wiseinvest513",
-      "display_name": "这是事实，其实不只是喝水，国人在饮食还有很多其他的“陋习” 其一：为什么山西人喜欢午睡？因为山西人中",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 181000.0,
-        "likes": 330.0
-      }
-    },
-    "can3yu": {
-      "handle": "can3yu",
-      "display_name": "你家金毛也这样吗 Deep ⚡木木 · 1726 赞 看过 17.9万 曝光",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 179000.0,
-        "likes": 1726.0
-      }
-    },
-    "vicentyip": {
-      "handle": "vicentyip",
-      "display_name": "精神文明建设任重道远，【真是便宜占不够，这大妈把试吃当成自助餐了，惹恼商家!】） 如是我闻 · 94",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 161000.0,
-        "likes": 94.0
-      }
-    },
-    "ws960815": {
-      "handle": "WS960815",
-      "display_name": "不求怜悯、只求方向 我年过40，今年生意失败，合伙人自杀，目前留下的债务全部落在了我身上，目前资产全",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 161000.0,
-        "likes": 426.0
-      }
-    },
-    "xueyu1125": {
-      "handle": "xueyu1125",
-      "display_name": "游戏代练今天真要彻底失业了，我已经把模型自动代打跑通了！！！ 用的是 LumineResearch ",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 161000.0,
-        "likes": 1479.0
-      }
-    },
-    "zuichunyan123": {
-      "handle": "zuichunyan123",
-      "display_name": "曝光 1615.4 万 醉春烟💗",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 155000.0,
-        "likes": 190.0
-      }
-    },
-    "yhiyo2011": {
-      "handle": "yhiyo2011",
-      "display_name": "在健身房当私教的哥们说，馆里有个四十岁大哥，办了年卡天天打卡，啥器械都不碰，死磕深蹲。杠铃片加得比教",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 154000.0,
-        "likes": 37.0
-      }
-    },
-    "graynotelab": {
-      "handle": "GrayNoteLab",
-      "display_name": "卧槽！哪个天才想出来的？ 这也太鬼畜了🤣🤣 灰度笔记 · 2349 赞 看过 15.3万 曝光",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 153000.0,
-        "likes": 2349.0
-      }
-    },
-    "iron868": {
-      "handle": "Iron868",
-      "display_name": "可惜呀，孙哥赢了流量，输了情商。 如果我是孙哥，我就捐19999.99u，比CZ少0.01u。 不是",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 146000.0,
-        "likes": 397.0
-      }
-    },
-    "qihang_zeng6688": {
-      "handle": "qihang_zeng6688",
-      "display_name": "梁杰财的遗像，举进了美国国会大厅 刚刚福克斯新闻放出画面，几十位美国国会议员齐刷刷站在众议院大厅里，",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 144000.0,
-        "likes": 93.0
-      }
-    },
-    "zeusky9": {
-      "handle": "zeusky9",
-      "display_name": "雪崩制造机，以小崩防大崩，长见识了 韩泡泡 · 146 赞 看过 14.4万 曝光",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 144000.0,
-        "likes": 146.0
-      }
-    },
-    "spark888": {
-      "handle": "spark888",
-      "display_name": "CZ显然是对“为了名声而捐款”不满意 梁杰才捐款，孙宇晨第一名、嗯哼第八名，自家项目Flap都第九名",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 143000.0,
-        "likes": 107.0
-      }
-    },
-    "captainlufei999": {
-      "handle": "CaptainLufei999",
-      "display_name": "涨粉 6136 粉 自己造船的路飞（装逼中）",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 140000.0,
-        "likes": 994.0
-      }
-    },
-    "0xluffy_eth": {
-      "handle": "0xluffy_eth",
-      "display_name": "吐血整理 35 个有大用的网站，建议收藏 1. http://twelveft.io 绕过付费墙 2",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 139000.0,
-        "likes": 1773.0
-      }
-    },
-    "laoyang945": {
-      "handle": "laoyang945",
-      "display_name": "想起这张图 老杨 · 1512 赞 看过 13.5万 曝光",
-      "tags": [
-        "今日爆款"
-      ],
-      "metrics": {
-        "exposure": 135000.0,
-        "likes": 1512.0
-      }
-    },
-    "king1818888": {
-      "handle": "king1818888",
-      "display_name": "计算机就业现在趋势很明显了 无脑转AI infra，写agent loop,虚拟化，分布式，harn",
+    "khazix0918": {
+      "handle": "Khazix0918",
+      "display_name": "分享一个我自己的Agent调度Skill，让Claude、GPT和Gemini完美协同。 数字生命卡",
       "tags": [
         "AI"
       ],
       "metrics": {
-        "exposure": 130000.0,
-        "likes": 1075.0
+        "exposure": 79000.0,
+        "likes": 535.0
       }
     },
-    "lonely__mh": {
-      "handle": "Lonely__MH",
-      "display_name": "🎉开源！ 开源！ 100 个运镜提示词，直接具象化了！！！ https://x.com/i/arti",
-      "tags": [
-        "科技"
-      ],
-      "metrics": {
-        "exposure": 103000.0,
-        "likes": 907.0
-      }
-    },
-    "xxuln1": {
-      "handle": "xxuln1",
-      "display_name": "同一个提示词 刚测试对比了下 Nano Banana 3 和 GPT Image 2.6 我怀疑GP",
+    "lidageai": {
+      "handle": "lidageai",
+      "display_name": "中国人用 ChatGPT，现在可以走越南渠道了，Claude 估计也快了。 12 月 9 日越南 M",
       "tags": [
         "AI"
       ],
       "metrics": {
-        "exposure": 98000.0,
-        "likes": 148.0
+        "exposure": 72000.0,
+        "likes": 177.0
       }
     }
   }
